@@ -1,6 +1,6 @@
 <div align="center">
 
-# FireFly - AWS Monitoring & Alerting System
+# FireFly - Automated Cloud Telemetry & Incident Alerting Engine
 
 **A Terraform-provisioned Amazon EC2 web server, monitored with CloudWatch Agent metrics, CloudWatch alarms, a dashboard, and SNS email alerts.**
 
